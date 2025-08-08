@@ -1,5 +1,5 @@
 #Basic Calculator Program
-#I'll use a while loop to repeatedly ask for the 1st number until a valid number is provided
+#I will use a while loop to repeatedly ask for the 1st number until a valid number is provided
 while True:
     try:
         num1 = float(input("Enter the first number:"))
