@@ -20,7 +20,7 @@ while True:
         break
     else:
         print("Invalid operation. Please enter +, -, *, or /")        
-#The calculation starts here
+#Code implemented by calculator
 if operation == '+':
     result = num1 + num2
     print(f"{num1} + {num2} = {result}")
