@@ -4,7 +4,7 @@ while True:
     try:
         num1 = float(input("Enter the first number:"))
         break
-    except ValueError:
+    except ValueError:# returns error because float is used to convert numeric values and not strings or any other type
         print("Invalid input. Please enter a valid number.")
 #Same to the second number
 while True:
